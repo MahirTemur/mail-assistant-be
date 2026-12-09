@@ -1,0 +1,14 @@
+server:
+  port: 8082
+
+app:
+  llm:
+    base-url: ${LLM_BASE_URL:}        # https://llm.sirket.local/v1
+    api-key: ${LLM_API_KEY:}
+    model: ${LLM_MODEL:}
+    temperature: 0.2
+    max-tokens: 800
+    timeout-seconds: 60
+    max-mail-chars: 24000
+  internal:
+    api-key: ${BACKEND_API_KEY:}      # BFF'teki BACKEND_API_KEY ile aynı olmalı
